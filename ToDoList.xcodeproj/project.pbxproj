@@ -32,7 +32,7 @@
 		1FC7ABB82EB17FD7002E3755 = {
 			isa = PBXGroup;
 			children = (
-				1FC7ABDB2EB18ED1002E3755 /* New Group */,
+				1FC7ABC32EB17FD7002E3755 /* ToDoList */,
 				1FC7ABC22EB17FD7002E3755 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,14 +43,6 @@
 				1FC7ABC12EB17FD7002E3755 /* ToDoList.app */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		1FC7ABDB2EB18ED1002E3755 /* New Group */ = {
-			isa = PBXGroup;
-			children = (
-				1FC7ABC32EB17FD7002E3755 /* ToDoList */,
-			);
-			path = "New Group";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
