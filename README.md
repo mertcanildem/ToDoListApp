@@ -22,11 +22,6 @@ Users can add, delete, reorder, and mark tasks as completed. The app uses `UserD
 
 ---
 
-## 📱 Screenshots
-*(Add some screenshots from your simulator here — makes your repo look great!)*
-
----
-
 ## How to Run
 1. Clone the repo:
    ```bash
