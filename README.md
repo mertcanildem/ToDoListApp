@@ -5,7 +5,7 @@ Users can add, delete, reorder, and mark tasks as completed. The app uses `UserD
 
 ---
 
-## ✨ Features
+## 🔧 Features
 - ➕ Add new tasks
 - ✅ Mark tasks as completed or incomplete
 - 🔁 Reorder tasks with drag & drop
